@@ -1,53 +1,50 @@
-<div>
+### Hi, I'm Abhishek Yadav 👋
 
-<h2>👋 &nbsp;About me...</h2>
+Software Engineer (**Backend & Full Stack**) with **5+ years** of experience building high-throughput backend systems, fintech payment infrastructure, and full-stack web applications.
 
-- 👉 &nbsp; I am Abhishek.
-- 👨🏻‍💻 &nbsp; I am a Full Stack Developer Web and Mobile App Developer.
+- 🔭 Currently at **M2P Fintech** (New Delhi), working on event-driven microservices, PCI-DSS payment systems, and LLM-powered workflow automation.
+- ⚡ **Highlights:**
+  - Built an async **Node.js + Kafka** Transaction Report service streaming **10K+ records** per report.
+  - Engineered **PCI-DSS Hosted Checkout APIs** handling **1,000+ daily transactions**, reducing payment failures by **20%**.
+  - Built **LLM-driven API workflow automation**, cutting manual processing effort by **50%**.
+  - Shipped **Next.js (SSR) & React** apps across 5+ production projects with **99.9% uptime**.
+- 🌐 Portfolio: [portfolio-v1-pied-six.vercel.app](https://portfolio-v1-pied-six.vercel.app/)
+- 📫 Reach me at **yaduvanshiabhi199823@gmail.com**
 
-</div>
+---
 
-<div>
-<h2> 🛠 &nbsp;Tech Stack</h2>
+### 🛠 Tech Stack
 
-- 💻 &nbsp;
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-333333?style=flat&logo=bootstrap&logoColor=563D7C)
-  ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-333333?style=flat&logo=tailwind-css)
-  ![Material UI](https://img.shields.io/badge/-Material%20UI-333333?style=flat&logo=material-ui)
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-  ![Express.js](https://img.shields.io/badge/-Express.js-333333?style=flat&logo=express)
-  ![Electron](https://img.shields.io/badge/-Electron-333333?style=flat&logo=electron)
-  ![Next.js](https://img.shields.io/badge/-Next.js-333333?style=flat&logo=next.js)
+**Languages & Frameworks**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
-- 🛢 &nbsp;
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
-  ![Firebase](https://img.shields.io/badge/-Firebase-333333?style=flat&logo=firebase)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  ![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown)
-- 🔧 &nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
-  ![Android Studio](https://img.shields.io/badge/-Android%20Studio-333333?style=flat&logo=android-studio&logoColor=007ACC)
-- 📱 &nbsp;
-![Flutter](https://img.shields.io/badge/-Flutter-333333?style=flat&logo=flutter)
-![Dart](https://img.shields.io/badge/-Dart-333333?style=flat&logo=dart)
-![React Native](https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react)
-</div>
+**Data, Messaging & Infra**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-<div>
-<h2>⚙️&nbsp;GitHub Analytics</h2>
-<img height="180px" style="margin: 5px" src="https://github-readme-stats.vercel.app/api?username=abhirock1998&count_private=true&show_icons=true&locale=en&theme=midnight-purple" alt="Abhishek's Github Stats"/>
+**Testing & Tools**
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<img height="180px" style="margin: 5px" src="https://github-readme-streak-stats.herokuapp.com/?user=abhirock1998&show_icons=true&theme=midnight-purple" alt="Abhishek's Streak Stats" />
+---
 
-<img height="180px" style="margin: 5px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhirock1998&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Abhishek's Streak Stats" />
-</div>
+### 🚀 Featured Projects
 
-<h2>Hacktoberfest</h2>
+- **[next-discord](https://github.com/abhirock1998/next-discord)** — Real-time Discord-style chat and P2P video calling app using WebSockets & WebRTC ([Live](https://next-discord-one.vercel.app/)).
+- **[Collectlo](https://collectlo.com)** — AMP Web Story platform built with Next.js and Prisma for fast SSR and data access.
 
-[![An image of @jack1998's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/jack1998)](https://holopin.io/@jack1998)
+---
+
+### 📊 GitHub Activity
+
+![Abhishek's Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=abhirock1998&theme=tokyonight&hide_border=true)
